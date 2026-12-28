@@ -9,7 +9,7 @@
       "base": {
         "image": "postgres",
         "tag": "18.7-trixie",
-        "digest": "sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579"
+        "digest": "sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc"
       },
       "copies": {
         "etcd": {
@@ -19,22 +19,22 @@
         }
       },
       "packages": {
-        "patroni": "4.1.6-2.pgdg13+1",
+        "patroni": "5.0.0-1.pgdg13+1",
         "python3-etcd": "0.4.5-6",
         "pgbouncer": "1.26.2-1.pgdg13+1",
-        "pgbackrest": "2.60.1-1.pgdg13+1",
+        "pgbackrest": "2.60.2-1.pgdg13+1",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
         "ca-certificates": "20250419+deb13u1",
         "postgresql-18-pgextwlist": "1.20-2.pgdg13+1",
         "postgresql-18-pgvector": "1.0.0-1.pgdg13+1",
-        "postgresql-18-postgis-3": "3.7.0+dfsg-3.pgdg13+1",
-        "postgresql-18-postgis-3-scripts": "3.7.0+dfsg-3.pgdg13+1",
+        "postgresql-18-postgis-3": "3.7.1+dfsg-1.pgdg13+1",
+        "postgresql-18-postgis-3-scripts": "3.7.1+dfsg-1.pgdg13+1",
         "postgresql-18-postgis-tiger-geocoder": "2025.2-2.pgdg13+1",
         "postgresql-18-address-standardizer": "3.7.0-2.pgdg13+1",
-        "postgresql-18-pgrouting": "4.0.3-1.pgdg13+1",
-        "postgresql-18-pgrouting-scripts": "4.0.3-1.pgdg13+1",
+        "postgresql-18-pgrouting": "4.1.0-1.pgdg13+1",
+        "postgresql-18-pgrouting-scripts": "4.1.0-1.pgdg13+1",
         "postgresql-18-h3": "4.2.3-6.pgdg13+1",
         "postgresql-18-mobilitydb": "1.3.3-2.pgdg13+1",
         "postgresql-18-pointcloud": "1.2.5-5.pgdg13+1",
@@ -59,7 +59,7 @@
         "postgresql-18-hll": "2.21-2.pgdg13+1",
         "postgresql-18-tdigest": "1.4.7-2.pgdg13+1",
         "postgresql-18-ip4r": "2.4.3-2.pgdg13+1",
-        "postgresql-18-unit": "7.11-1.pgdg13+1",
+        "postgresql-18-unit": "8.0-1.pgdg13+1",
         "postgresql-18-semver": "0.43.0-2.pgdg13+1",
         "postgresql-18-debversion": "1.2.0-4.pgdg13+1",
         "postgresql-18-asn1oid": "1.6-4.pgdg13+1",
@@ -88,7 +88,7 @@
         "postgresql-18-squeeze": "1.9.6-1.pgdg13+1",
         "postgresql-18-pg-rewrite": "2.2-3.pgdg13+1",
         "postgresql-18-hypopg": "1.4.6-1.pgdg13+1",
-        "postgresql-18-pg-hint-plan": "1.8.1-1.pgdg13+2",
+        "postgresql-18-pg-hint-plan": "1.8.1-2.pgdg13+1",
         "postgresql-18-preprepare": "0.10-1.pgdg13+1",
         "postgresql-18-toastinfo": "1.7-2.pgdg13+1",
         "postgresql-18-pg-permissions": "1.6-1.pgdg13+2",
@@ -110,7 +110,7 @@
         "postgresql-18-pljs": "1.0.7-1.pgdg13+1",
         "postgresql-18-pllua": "1:2.0.12-9.pgdg13+1",
         "postgresql-18-wal2json": "2.7-2.pgdg13+1",
-        "postgresql-18-decoderbufs": "3.8.0~beta1-1.pgdg13+1",
+        "postgresql-18-decoderbufs": "3.8.0-1.pgdg13+1",
         "postgresql-plperl-18": "18.7-1.pgdg13+5",
         "postgresql-pltcl-18": "18.7-1.pgdg13+5"
       }
@@ -122,7 +122,7 @@
       "base": {
         "image": "postgres",
         "tag": "17.12-trixie",
-        "digest": "sha256:1b1eb5b6a5814539681da4115da7c68dba070af277f94e0a771b05d3b2ff4b3a"
+        "digest": "sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57"
       },
       "copies": {
         "etcd": {
@@ -132,22 +132,22 @@
         }
       },
       "packages": {
-        "patroni": "4.1.6-2.pgdg13+1",
+        "patroni": "5.0.0-1.pgdg13+1",
         "python3-etcd": "0.4.5-6",
         "pgbouncer": "1.26.2-1.pgdg13+1",
-        "pgbackrest": "2.60.1-1.pgdg13+1",
+        "pgbackrest": "2.60.2-1.pgdg13+1",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
         "ca-certificates": "20250419+deb13u1",
         "postgresql-17-pgextwlist": "1.20-2.pgdg13+1",
         "postgresql-17-pgvector": "1.0.0-1.pgdg13+1",
-        "postgresql-17-postgis-3": "3.7.0+dfsg-3.pgdg13+1",
-        "postgresql-17-postgis-3-scripts": "3.7.0+dfsg-3.pgdg13+1",
+        "postgresql-17-postgis-3": "3.7.1+dfsg-1.pgdg13+1",
+        "postgresql-17-postgis-3-scripts": "3.7.1+dfsg-1.pgdg13+1",
         "postgresql-17-postgis-tiger-geocoder": "2025.2-2.pgdg13+1",
         "postgresql-17-address-standardizer": "3.7.0-2.pgdg13+1",
-        "postgresql-17-pgrouting": "4.0.3-1.pgdg13+1",
-        "postgresql-17-pgrouting-scripts": "4.0.3-1.pgdg13+1",
+        "postgresql-17-pgrouting": "4.1.0-1.pgdg13+1",
+        "postgresql-17-pgrouting-scripts": "4.1.0-1.pgdg13+1",
         "postgresql-17-h3": "4.2.3-6.pgdg13+1",
         "postgresql-17-mobilitydb": "1.3.3-2.pgdg13+1",
         "postgresql-17-pointcloud": "1.2.5-5.pgdg13+1",
@@ -172,7 +172,7 @@
         "postgresql-17-hll": "2.21-2.pgdg13+1",
         "postgresql-17-tdigest": "1.4.7-2.pgdg13+1",
         "postgresql-17-ip4r": "2.4.3-2.pgdg13+1",
-        "postgresql-17-unit": "7.11-1.pgdg13+1",
+        "postgresql-17-unit": "8.0-1.pgdg13+1",
         "postgresql-17-semver": "0.43.0-2.pgdg13+1",
         "postgresql-17-debversion": "1.2.0-4.pgdg13+1",
         "postgresql-17-asn1oid": "1.6-4.pgdg13+1",
@@ -201,7 +201,7 @@
         "postgresql-17-squeeze": "1.9.6-1.pgdg13+1",
         "postgresql-17-pg-rewrite": "2.2-3.pgdg13+1",
         "postgresql-17-hypopg": "1.4.6-1.pgdg13+1",
-        "postgresql-17-pg-hint-plan": "1.7.2-1.pgdg13+2",
+        "postgresql-17-pg-hint-plan": "1.7.2-2.pgdg13+1",
         "postgresql-17-preprepare": "0.10-1.pgdg13+1",
         "postgresql-17-toastinfo": "1.7-2.pgdg13+1",
         "postgresql-17-pg-permissions": "1.6-1.pgdg13+2",
@@ -222,7 +222,7 @@
         "postgresql-17-pljs": "1.0.7-1.pgdg13+1",
         "postgresql-17-pllua": "1:2.0.12-9.pgdg13+1",
         "postgresql-17-wal2json": "2.7-2.pgdg13+1",
-        "postgresql-17-decoderbufs": "3.8.0~beta1-1.pgdg13+1",
+        "postgresql-17-decoderbufs": "3.8.0-1.pgdg13+1",
         "postgresql-plperl-17": "17.12-1.pgdg13+1",
         "postgresql-pltcl-17": "17.12-1.pgdg13+1"
       }
@@ -234,7 +234,7 @@
       "base": {
         "image": "postgres",
         "tag": "16.16-trixie",
-        "digest": "sha256:ecbbbb0453093dc78b6b392958709fe7a7c631c1e860f0123ef4938c2c5246ea"
+        "digest": "sha256:8c56a5f8982cf54400049fdfa1887ac6c3894f9a3c2e1c96646a69a7b9751084"
       },
       "copies": {
         "etcd": {
@@ -244,22 +244,22 @@
         }
       },
       "packages": {
-        "patroni": "4.1.6-2.pgdg13+1",
+        "patroni": "5.0.0-1.pgdg13+1",
         "python3-etcd": "0.4.5-6",
         "pgbouncer": "1.26.2-1.pgdg13+1",
-        "pgbackrest": "2.60.1-1.pgdg13+1",
+        "pgbackrest": "2.60.2-1.pgdg13+1",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
         "ca-certificates": "20250419+deb13u1",
         "postgresql-16-pgextwlist": "1.20-2.pgdg13+1",
         "postgresql-16-pgvector": "1.0.0-1.pgdg13+1",
-        "postgresql-16-postgis-3": "3.7.0+dfsg-3.pgdg13+1",
-        "postgresql-16-postgis-3-scripts": "3.7.0+dfsg-3.pgdg13+1",
+        "postgresql-16-postgis-3": "3.7.1+dfsg-1.pgdg13+1",
+        "postgresql-16-postgis-3-scripts": "3.7.1+dfsg-1.pgdg13+1",
         "postgresql-16-postgis-tiger-geocoder": "2025.2-2.pgdg13+1",
         "postgresql-16-address-standardizer": "3.7.0-2.pgdg13+1",
-        "postgresql-16-pgrouting": "4.0.3-1.pgdg13+1",
-        "postgresql-16-pgrouting-scripts": "4.0.3-1.pgdg13+1",
+        "postgresql-16-pgrouting": "4.1.0-1.pgdg13+1",
+        "postgresql-16-pgrouting-scripts": "4.1.0-1.pgdg13+1",
         "postgresql-16-h3": "4.2.3-6.pgdg13+1",
         "postgresql-16-mobilitydb": "1.3.3-2.pgdg13+1",
         "postgresql-16-pointcloud": "1.2.5-5.pgdg13+1",
@@ -283,7 +283,7 @@
         "postgresql-16-hll": "2.21-2.pgdg13+1",
         "postgresql-16-tdigest": "1.4.7-2.pgdg13+1",
         "postgresql-16-ip4r": "2.4.3-2.pgdg13+1",
-        "postgresql-16-unit": "7.11-1.pgdg13+1",
+        "postgresql-16-unit": "8.0-1.pgdg13+1",
         "postgresql-16-semver": "0.43.0-2.pgdg13+1",
         "postgresql-16-debversion": "1.2.0-4.pgdg13+1",
         "postgresql-16-asn1oid": "1.6-4.pgdg13+1",
@@ -312,7 +312,7 @@
         "postgresql-16-squeeze": "1.9.6-1.pgdg13+1",
         "postgresql-16-pg-rewrite": "2.2-3.pgdg13+1",
         "postgresql-16-hypopg": "1.4.6-1.pgdg13+1",
-        "postgresql-16-pg-hint-plan": "1.6.3-1.pgdg13+2",
+        "postgresql-16-pg-hint-plan": "1.6.3-2.pgdg13+1",
         "postgresql-16-preprepare": "0.10-1.pgdg13+1",
         "postgresql-16-toastinfo": "1.7-2.pgdg13+1",
         "postgresql-16-pg-permissions": "1.6-1.pgdg13+2",
@@ -333,7 +333,7 @@
         "postgresql-16-pljs": "1.0.7-1.pgdg13+1",
         "postgresql-16-pllua": "1:2.0.12-9.pgdg13+1",
         "postgresql-16-wal2json": "2.7-2.pgdg13+1",
-        "postgresql-16-decoderbufs": "3.8.0~beta1-1.pgdg13+1",
+        "postgresql-16-decoderbufs": "3.8.0-1.pgdg13+1",
         "postgresql-plperl-16": "16.16-1.pgdg13+1",
         "postgresql-pltcl-16": "16.16-1.pgdg13+1"
       }
@@ -345,7 +345,7 @@
       "base": {
         "image": "postgres",
         "tag": "15.20-trixie",
-        "digest": "sha256:dc4093953f104054d485ef4829eb20b7e72d7aec8851de75408333d4002f9dcd"
+        "digest": "sha256:5d4ebd8c2a83b1322d09de54bbc5cf9aa452dad0437209204f6410603599b538"
       },
       "copies": {
         "etcd": {
@@ -355,21 +355,21 @@
         }
       },
       "packages": {
-        "patroni": "4.1.6-2.pgdg13+1",
+        "patroni": "5.0.0-1.pgdg13+1",
         "python3-etcd": "0.4.5-6",
         "pgbouncer": "1.26.2-1.pgdg13+1",
-        "pgbackrest": "2.60.1-1.pgdg13+1",
+        "pgbackrest": "2.60.2-1.pgdg13+1",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
         "ca-certificates": "20250419+deb13u1",
         "postgresql-15-pgextwlist": "1.20-2.pgdg13+1",
         "postgresql-15-pgvector": "1.0.0-1.pgdg13+1",
-        "postgresql-15-postgis-3": "3.7.0+dfsg-3.pgdg13+1",
-        "postgresql-15-postgis-3-scripts": "3.7.0+dfsg-3.pgdg13+1",
+        "postgresql-15-postgis-3": "3.7.1+dfsg-1.pgdg13+1",
+        "postgresql-15-postgis-3-scripts": "3.7.1+dfsg-1.pgdg13+1",
         "postgresql-15-address-standardizer": "3.7.0-2.pgdg13+1",
-        "postgresql-15-pgrouting": "4.0.3-1.pgdg13+1",
-        "postgresql-15-pgrouting-scripts": "4.0.3-1.pgdg13+1",
+        "postgresql-15-pgrouting": "4.1.0-1.pgdg13+1",
+        "postgresql-15-pgrouting-scripts": "4.1.0-1.pgdg13+1",
         "postgresql-15-h3": "4.2.3-6.pgdg13+1",
         "postgresql-15-mobilitydb": "1.3.3-2.pgdg13+1",
         "postgresql-15-pointcloud": "1.2.5-5.pgdg13+1",
@@ -393,7 +393,7 @@
         "postgresql-15-hll": "2.21-2.pgdg13+1",
         "postgresql-15-tdigest": "1.4.7-2.pgdg13+1",
         "postgresql-15-ip4r": "2.4.3-2.pgdg13+1",
-        "postgresql-15-unit": "7.11-1.pgdg13+1",
+        "postgresql-15-unit": "8.0-1.pgdg13+1",
         "postgresql-15-semver": "0.43.0-2.pgdg13+1",
         "postgresql-15-debversion": "1.2.0-4.pgdg13+1",
         "postgresql-15-asn1oid": "1.6-4.pgdg13+1",
@@ -422,7 +422,7 @@
         "postgresql-15-squeeze": "1.9.6-1.pgdg13+1",
         "postgresql-15-pg-rewrite": "2.2-3.pgdg13+1",
         "postgresql-15-hypopg": "1.4.6-1.pgdg13+1",
-        "postgresql-15-pg-hint-plan": "1.5.4-1.pgdg13+2",
+        "postgresql-15-pg-hint-plan": "1.5.4-2.pgdg13+1",
         "postgresql-15-preprepare": "0.10-1.pgdg13+1",
         "postgresql-15-toastinfo": "1.7-2.pgdg13+1",
         "postgresql-15-pg-permissions": "1.6-1.pgdg13+2",
@@ -442,7 +442,7 @@
         "postgresql-15-pljs": "1.0.7-1.pgdg13+1",
         "postgresql-15-pllua": "1:2.0.12-9.pgdg13+1",
         "postgresql-15-wal2json": "2.7-2.pgdg13+1",
-        "postgresql-15-decoderbufs": "3.8.0~beta1-1.pgdg13+1",
+        "postgresql-15-decoderbufs": "3.8.0-1.pgdg13+1",
         "postgresql-plperl-15": "15.20-1.pgdg13+1",
         "postgresql-pltcl-15": "15.20-1.pgdg13+1"
       }
